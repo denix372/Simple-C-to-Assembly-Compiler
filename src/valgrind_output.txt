@@ -1,0 +1,81 @@
+==5855== Memcheck, a memory error detector
+==5855== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==5855== Using Valgrind-3.18.1 and LibVEX; rerun with -h for copyright info
+==5855== Command: ./a.out
+==5855== Parent PID: 504
+==5855== 
+==5855== Conditional jump or move depends on uninitialised value(s)
+==5855==    at 0x484E9FC: index (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==5855==    by 0x109277: equal (in /mnt/d/Documents/IOCLA-TEMA1/tema-1-2025/src/a.out)
+==5855==    by 0x10A083: main (in /mnt/d/Documents/IOCLA-TEMA1/tema-1-2025/src/a.out)
+==5855==  Uninitialised value was created by a stack allocation
+==5855==    at 0x109D3C: main (in /mnt/d/Documents/IOCLA-TEMA1/tema-1-2025/src/a.out)
+==5855== 
+==5855== Conditional jump or move depends on uninitialised value(s)
+==5855==    at 0x484EA0A: index (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==5855==    by 0x109277: equal (in /mnt/d/Documents/IOCLA-TEMA1/tema-1-2025/src/a.out)
+==5855==    by 0x10A083: main (in /mnt/d/Documents/IOCLA-TEMA1/tema-1-2025/src/a.out)
+==5855==  Uninitialised value was created by a stack allocation
+==5855==    at 0x109D3C: main (in /mnt/d/Documents/IOCLA-TEMA1/tema-1-2025/src/a.out)
+==5855== 
+==5855== Conditional jump or move depends on uninitialised value(s)
+==5855==    at 0x48EDE1D: _IO_file_overflow@@GLIBC_2.2.5 (fileops.c:782)
+==5855==    by 0x48D83DB: __vfprintf_internal (vfprintf-internal.c:1517)
+==5855==    by 0x48C179E: printf (printf.c:33)
+==5855==    by 0x1092A0: equal (in /mnt/d/Documents/IOCLA-TEMA1/tema-1-2025/src/a.out)
+==5855==    by 0x10A083: main (in /mnt/d/Documents/IOCLA-TEMA1/tema-1-2025/src/a.out)
+==5855==  Uninitialised value was created by a stack allocation
+==5855==    at 0x109D3C: main (in /mnt/d/Documents/IOCLA-TEMA1/tema-1-2025/src/a.out)
+==5855== 
+==5855== Syscall param write(buf) points to uninitialised byte(s)
+==5855==    at 0x4975887: write (write.c:26)
+==5855==    by 0x48EBEEC: _IO_file_write@@GLIBC_2.2.5 (fileops.c:1180)
+==5855==    by 0x48ED9E0: new_do_write (fileops.c:448)
+==5855==    by 0x48ED9E0: _IO_new_do_write (fileops.c:425)
+==5855==    by 0x48ED9E0: _IO_do_write@@GLIBC_2.2.5 (fileops.c:422)
+==5855==    by 0x48EC6D4: _IO_new_file_xsputn (fileops.c:1243)
+==5855==    by 0x48EC6D4: _IO_file_xsputn@@GLIBC_2.2.5 (fileops.c:1196)
+==5855==    by 0x48D6FC9: outstring_func (vfprintf-internal.c:239)
+==5855==    by 0x48D6FC9: __vfprintf_internal (vfprintf-internal.c:1593)
+==5855==    by 0x48C179E: printf (printf.c:33)
+==5855==    by 0x1092A0: equal (in /mnt/d/Documents/IOCLA-TEMA1/tema-1-2025/src/a.out)
+==5855==    by 0x10A083: main (in /mnt/d/Documents/IOCLA-TEMA1/tema-1-2025/src/a.out)
+==5855==  Address 0x4a8d48a is 10 bytes inside a block of size 1,024 alloc'd
+==5855==    at 0x4848899: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==5855==    by 0x48DFBA3: _IO_file_doallocate (filedoalloc.c:101)
+==5855==    by 0x48EECDF: _IO_doallocbuf (genops.c:347)
+==5855==    by 0x48EDF5F: _IO_file_overflow@@GLIBC_2.2.5 (fileops.c:744)
+==5855==    by 0x48EC6D4: _IO_new_file_xsputn (fileops.c:1243)
+==5855==    by 0x48EC6D4: _IO_file_xsputn@@GLIBC_2.2.5 (fileops.c:1196)
+==5855==    by 0x48D614C: outstring_func (vfprintf-internal.c:239)
+==5855==    by 0x48D614C: __vfprintf_internal (vfprintf-internal.c:1263)
+==5855==    by 0x48C179E: printf (printf.c:33)
+==5855==    by 0x109258: equal (in /mnt/d/Documents/IOCLA-TEMA1/tema-1-2025/src/a.out)
+==5855==    by 0x10A083: main (in /mnt/d/Documents/IOCLA-TEMA1/tema-1-2025/src/a.out)
+==5855==  Uninitialised value was created by a stack allocation
+==5855==    at 0x109D3C: main (in /mnt/d/Documents/IOCLA-TEMA1/tema-1-2025/src/a.out)
+==5855== 
+==5855== 
+==5855== Process terminating with default action of signal 2 (SIGINT)
+==5855==    at 0x49757E2: read (read.c:26)
+==5855==    by 0x48EDC35: _IO_file_underflow@@GLIBC_2.2.5 (fileops.c:516)
+==5855==    by 0x48EED95: _IO_default_uflow (genops.c:362)
+==5855==    by 0x48E141B: _IO_getline_info (iogetline.c:60)
+==5855==    by 0x48E040F: fgets (iofgets.c:53)
+==5855==    by 0x10A09E: main (in /mnt/d/Documents/IOCLA-TEMA1/tema-1-2025/src/a.out)
+==5855== 
+==5855== HEAP SUMMARY:
+==5855==     in use at exit: 2,048 bytes in 2 blocks
+==5855==   total heap usage: 2 allocs, 0 frees, 2,048 bytes allocated
+==5855== 
+==5855== LEAK SUMMARY:
+==5855==    definitely lost: 0 bytes in 0 blocks
+==5855==    indirectly lost: 0 bytes in 0 blocks
+==5855==      possibly lost: 0 bytes in 0 blocks
+==5855==    still reachable: 2,048 bytes in 2 blocks
+==5855==         suppressed: 0 bytes in 0 blocks
+==5855== Reachable blocks (those to which a pointer was found) are not shown.
+==5855== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==5855== 
+==5855== For lists of detected and suppressed errors, rerun with: -s
+==5855== ERROR SUMMARY: 70 errors from 4 contexts (suppressed: 0 from 0)

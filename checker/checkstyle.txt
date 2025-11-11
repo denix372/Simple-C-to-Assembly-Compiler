@@ -1,0 +1,44 @@
+./src/main.c:39: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:42: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:45: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:51: CHECK:BRACES: Unbalanced braces around else statement
+./src/main.c:52: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:55: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:58: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:67: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:70: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:73: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:79: CHECK:BRACES: Unbalanced braces around else statement
+./src/main.c:80: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:83: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:86: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:117: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:120: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:123: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:129: CHECK:BRACES: Unbalanced braces around else statement
+./src/main.c:130: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:133: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:136: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:145: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:148: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:151: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:157: CHECK:BRACES: Unbalanced braces around else statement
+./src/main.c:158: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:161: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:164: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:207: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:210: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:213: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:219: CHECK:BRACES: Unbalanced braces around else statement
+./src/main.c:220: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:223: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:226: WARNING:DEEP_INDENTATION: Too many leading tabs - consider code refactoring
+./src/main.c:305: CHECK:BRACES: Blank lines aren't necessary before a close brace '}'
+./src/main.c:307: CHECK:BRACES: Unbalanced braces around else statement
+./src/main.c:320: CHECK:BRACES: Unbalanced braces around else statement
+./src/main.c:330: CHECK:BRACES: braces {} should be used on all arms of this statement
+./src/main.c:341: CHECK:BRACES: Blank lines aren't necessary before a close brace '}'
+./src/main.c:343: CHECK:BRACES: Unbalanced braces around else statement
+./src/main.c:356: CHECK:BRACES: Unbalanced braces around else statement
+./src/main.c:395: WARNING:MISSING_EOF_NEWLINE: adding a line without newline at end of file
+./src/main.c:395: WARNING:LONG_FUNCTION: 'main' function definition is 389 lines, perhaps refactor
